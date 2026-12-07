@@ -1,0 +1,47 @@
+[
+    {
+        "book_id": "B001",
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "available": true,
+        "borrower": null,
+        "borrow_date": null,
+        "due_date": null
+    },
+    {
+        "book_id": "B002",
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "available": true,
+        "borrower": null,
+        "borrow_date": null,
+        "due_date": null
+    },
+    {
+        "book_id": "B003",
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "available": true,
+        "borrower": null,
+        "borrow_date": null,
+        "due_date": null
+    },
+    {
+        "book_id": "B004",
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "available": true,
+        "borrower": null,
+        "borrow_date": null,
+        "due_date": null
+    },
+    {
+        "book_id": "B005",
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "available": true,
+        "borrower": null,
+        "borrow_date": null,
+        "due_date": null
+    }
+]

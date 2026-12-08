@@ -1,0 +1,10 @@
+FOOD DELIVERY - DAILY SALES REPORT
+Date: 08-12-2026
+----------------------------------------
+Total Orders Processed: 10
+Total Revenue: Rs. 4022.00
+
+HIGHEST VALUE ORDER
+Order ID: 2
+Customer: Meera
+Order Value: Rs. 522.00

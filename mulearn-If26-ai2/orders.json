@@ -1,0 +1,13 @@
+
+[
+  {"order_id": 1, "customer": "Arun", "items": {"Burger": 2, "Juice": 1}},
+  {"order_id": 2, "customer": "Meera", "items": {"Pizza": 2, "French Fries": 1}},
+  {"order_id": 3, "customer": "Rahul", "items": {"Pasta": 1, "Juice": 2}},
+  {"order_id": 4, "customer": "Anu", "items": {"Sandwich": 3}},
+  {"order_id": 5, "customer": "Vishnu", "items": {"Shawarma": 2, "Juice": 2}},
+  {"order_id": 6, "customer": "Diya", "items": {"Burger": 1, "Pizza": 1}},
+  {"order_id": 7, "customer": "Nikhil", "items": {"Pasta": 2, "French Fries": 2}},
+  {"order_id": 8, "customer": "Sara", "items": {"Pizza": 1, "Sandwich": 2}},
+  {"order_id": 9, "customer": "Akhil", "items": {"Burger": 3, "Shawarma": 1}},
+  {"order_id": 10, "customer": "Neha", "items": {"Juice": 3, "French Fries": 1}}
+]

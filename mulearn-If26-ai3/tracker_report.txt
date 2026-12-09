@@ -1,0 +1,67 @@
+PERSONAL JOB APPLICATION TRACKER
+Report Date: 2026-12-09
+==================================================
+
+ALL JOB APPLICATIONS
+--------------------------------------------------
+ID: 1
+Company: Google
+Role: Software Engineer Intern
+Status: Selected
+Application Date: 2026-11-20
+------------------------------
+ID: 2
+Company: Microsoft
+Role: Frontend Developer Intern
+Status: Applied
+Application Date: 2026-11-22
+------------------------------
+ID: 3
+Company: Infosys
+Role: Systems Engineer
+Status: Selected
+Application Date: 2026-11-15
+------------------------------
+ID: 4
+Company: Amazon
+Role: SDE Intern
+Status: Rejected
+Application Date: 2026-11-10
+------------------------------
+ID: 5
+Company: TCS
+Role: Python Developer
+Status: Applied
+Application Date: 2026-11-25
+------------------------------
+ID: 6
+Company: Zoho
+Role: Software Developer
+Status: Interview
+Application Date: 2026-11-28
+------------------------------
+ID: 7
+Company: Wipro
+Role: Project Engineer
+Status: Rejected
+Application Date: 2026-11-18
+------------------------------
+ID: 8
+Company: IBM
+Role: AI Research Intern
+Status: Applied
+Application Date: 2026-12-01
+------------------------------
+
+JOB APPLICATION SUMMARY
+========================================
+Total Applications: 8
+
+Applied: 3
+Interview: 1
+Selected: 2
+Rejected: 2
+
+APPLICATIONS AT INTERVIEW STAGE
+----------------------------------------
+Zoho - Software Developer (ID: 6)

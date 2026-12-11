@@ -1,0 +1,22 @@
+
+========================================
+       TRAVEL INTELLIGENCE REPORT
+========================================
+
+Country       : India
+Capital       : New Delhi
+Currency      : Not available
+Population    : 1,429,404,000
+Languages     : English, Hindi, Tamil
+Region        : Asia
+Subregion     : Southern Asia
+
+Neighbouring Countries:
+- Bangladesh
+- Bhutan
+- Myanmar
+- China
+- Nepal
+- Pakistan
+
+========================================

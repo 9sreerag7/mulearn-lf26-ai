@@ -1,0 +1,17 @@
+
+========================================
+       TRAVEL INTELLIGENCE REPORT
+========================================
+
+Country       : Japan
+Capital       : Tokyo
+Currency      : Not available
+Population    : 122,430,000
+Languages     : Japanese
+Region        : Asia
+Subregion     : Eastern Asia
+
+Neighbouring Countries:
+- No neighbouring countries.
+
+========================================
